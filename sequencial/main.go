@@ -1,10 +1,3 @@
-// Multiplicação de matrizes: versão sequencial (referência para o speedup).
-//
-// Uso: ./sequencial [-n 5000]
-//
-// As funções geraMatrizes, multiplica e verifica devem ser usadas na versão
-// paralela SEM ALTERAÇÃO: as medições só são comparáveis se as duas versões
-// usarem exatamente o mesmo código de geração e de cálculo.
 package main
 
 import (
@@ -56,11 +49,6 @@ func geraMatrizes(n int) (A, B []float64) {
 	return A, B
 }
 
-// multiplica calcula C = A × B para um bloco de linhas de A.
-// A e C têm o mesmo número de linhas (len(A)/n); B é a matriz n×n inteira.
-//
-// Os laços estão na ordem i-k-j: o laço interno percorre uma linha de B e
-// uma linha de C, posições contíguas na memória, o que aproveita a cache.
 func multiplica(A, B, C []float64, n int) {
 	linhas := len(A) / n
 	for i := 0; i < linhas; i++ {

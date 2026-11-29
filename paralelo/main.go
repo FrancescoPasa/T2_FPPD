@@ -1,21 +1,3 @@
-// Multiplicação de matrizes C = A x B com MPI (gompi).
-//
-// Divisão do trabalho: decomposição 1D por blocos de linhas.
-//   - o rank r recebe nLin(r) = N/p linhas de A (+1 se r < N%p), o que
-//     funciona para qualquer p, inclusive quando N não é divisível por p;
-//   - B é necessária inteira em todos os processos e é difundida com um
-//     broadcast em árvore binomial (log2 p passos) feito com Send/Recv,
-//     pois o gompi não oferece MPI_Bcast;
-//   - cada processo calcula seu bloco de linhas de C e envia ao rank 0.
-//
-// Medição (MPI_Wtime no rank 0, fases separadas por barreiras):
-//
-//	t0 (após barreira inicial) | geração | distribuição | barreira |
-//	cálculo | barreira | coleta -> t4.  Total = t4 - t0.
-//
-// As barreiras garantem que cada fase termina quando o processo mais
-// lento termina, então o total corresponde ao processo mais lento.
-// O tempo de cálculo de cada processo é medido localmente e enviado ao rank 0.
 package main
 
 import (
