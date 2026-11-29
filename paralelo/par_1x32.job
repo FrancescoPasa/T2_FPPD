@@ -1,0 +1,31 @@
+#!/bin/bash
+#SBATCH -J par_1x32
+#SBATCH -N 1
+#SBATCH --ntasks-per-node=16
+#SBATCH --exclusive
+#SBATCH --export=ALL
+#SBATCH --no-requeue
+#SBATCH -t 01:00:00
+#SBATCH -o %x.%j.out
+
+# Versão paralela: 1 nó(s) x 32 processos por nó = 32 processos, 10 repetições, N = 5000.
+# Compilar antes, no frontend (go build -o paralelo .), e submeter de dentro de paralelo/:
+#   sbatch par_1x32.job
+# Teste rápido (não é medição):  sbatch par_1x32.job -n 500
+# O Slurm reserva no máximo 16 tarefas por nó; --oversubscribe permite ao mpirun
+# lançar 32 processos (mais que as 16 threads de hardware) e --bind-to none evita
+# que o Open MPI recuse a execução por falta de núcleos para fixar os processos.
+
+export PATH=/LADAPPs/OpenMPI/openmpi-4.1.1/bin:$PATH
+
+echo "Início: $(date)"
+echo "Job:    $SLURM_JOB_ID"
+echo "Nós:    $SLURM_JOB_NODELIST"
+echo "CONFIG nodes=1 ppn=32 procs=32"
+
+for r in $(seq 1 10); do
+  echo "== Repetição $r"
+  mpirun -np 32 --map-by ppr:32:node --oversubscribe --bind-to none ./paralelo "$@"
+done
+
+echo "Fim:    $(date)"

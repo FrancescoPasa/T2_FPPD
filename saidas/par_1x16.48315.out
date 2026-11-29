@@ -1,0 +1,265 @@
+Início: Sun Nov 29 16:47:15 -03 2026
+Job:    48315
+Nós:    atlantica05
+CONFIG nodes=1 ppn=16 procs=16
+== Repetição 1
+Paralelo: N=5000, processos=16, host=atlantica05
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+TEMPOS procs=16 total=69.267394 geracao=1.083062 distribuicao=1.442025 calculo=66.149714 coleta=0.592593
+CALC rank=0 host=atlantica05 linhas=313 tempo=65.928655
+CALC rank=1 host=atlantica05 linhas=313 tempo=65.340306
+CALC rank=2 host=atlantica05 linhas=313 tempo=65.597177
+CALC rank=3 host=atlantica05 linhas=313 tempo=65.619569
+CALC rank=4 host=atlantica05 linhas=313 tempo=65.529833
+CALC rank=5 host=atlantica05 linhas=313 tempo=65.604987
+CALC rank=6 host=atlantica05 linhas=313 tempo=65.721914
+CALC rank=7 host=atlantica05 linhas=313 tempo=65.729000
+CALC rank=8 host=atlantica05 linhas=312 tempo=66.136855
+CALC rank=9 host=atlantica05 linhas=312 tempo=66.111960
+CALC rank=10 host=atlantica05 linhas=312 tempo=66.019843
+CALC rank=11 host=atlantica05 linhas=312 tempo=65.932619
+CALC rank=12 host=atlantica05 linhas=312 tempo=66.046436
+CALC rank=13 host=atlantica05 linhas=312 tempo=65.934786
+CALC rank=14 host=atlantica05 linhas=312 tempo=66.149580
+CALC rank=15 host=atlantica05 linhas=312 tempo=66.144141
+CALC_RESUMO min=65.340306 max=66.149580 desbalanceamento=1.0124
+== Repetição 2
+Paralelo: N=5000, processos=16, host=atlantica05
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+TEMPOS procs=16 total=69.428964 geracao=1.095860 distribuicao=1.491774 calculo=66.244180 coleta=0.597150
+CALC rank=0 host=atlantica05 linhas=313 tempo=66.035604
+CALC rank=1 host=atlantica05 linhas=313 tempo=65.521109
+CALC rank=2 host=atlantica05 linhas=313 tempo=65.616877
+CALC rank=3 host=atlantica05 linhas=313 tempo=65.680337
+CALC rank=4 host=atlantica05 linhas=313 tempo=65.571315
+CALC rank=5 host=atlantica05 linhas=313 tempo=65.616045
+CALC rank=6 host=atlantica05 linhas=313 tempo=65.662911
+CALC rank=7 host=atlantica05 linhas=313 tempo=65.624006
+CALC rank=8 host=atlantica05 linhas=312 tempo=66.244066
+CALC rank=9 host=atlantica05 linhas=312 tempo=66.197243
+CALC rank=10 host=atlantica05 linhas=312 tempo=66.222625
+CALC rank=11 host=atlantica05 linhas=312 tempo=66.179826
+CALC rank=12 host=atlantica05 linhas=312 tempo=66.237034
+CALC rank=13 host=atlantica05 linhas=312 tempo=66.200783
+CALC rank=14 host=atlantica05 linhas=312 tempo=66.219030
+CALC rank=15 host=atlantica05 linhas=312 tempo=66.197897
+CALC_RESUMO min=65.521109 max=66.244066 desbalanceamento=1.0110
+== Repetição 3
+Paralelo: N=5000, processos=16, host=atlantica05
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+TEMPOS procs=16 total=69.344000 geracao=1.097772 distribuicao=1.494474 calculo=66.174429 coleta=0.577325
+CALC rank=0 host=atlantica05 linhas=313 tempo=65.943695
+CALC rank=1 host=atlantica05 linhas=313 tempo=65.331007
+CALC rank=2 host=atlantica05 linhas=313 tempo=65.565555
+CALC rank=3 host=atlantica05 linhas=313 tempo=65.594027
+CALC rank=4 host=atlantica05 linhas=313 tempo=65.544212
+CALC rank=5 host=atlantica05 linhas=313 tempo=65.586428
+CALC rank=6 host=atlantica05 linhas=313 tempo=65.528343
+CALC rank=7 host=atlantica05 linhas=313 tempo=65.536324
+CALC rank=8 host=atlantica05 linhas=312 tempo=66.174316
+CALC rank=9 host=atlantica05 linhas=312 tempo=66.133517
+CALC rank=10 host=atlantica05 linhas=312 tempo=66.059049
+CALC rank=11 host=atlantica05 linhas=312 tempo=65.997879
+CALC rank=12 host=atlantica05 linhas=312 tempo=66.123551
+CALC rank=13 host=atlantica05 linhas=312 tempo=66.030701
+CALC rank=14 host=atlantica05 linhas=312 tempo=66.051018
+CALC rank=15 host=atlantica05 linhas=312 tempo=66.057340
+CALC_RESUMO min=65.331007 max=66.174316 desbalanceamento=1.0129
+== Repetição 4
+Paralelo: N=5000, processos=16, host=atlantica05
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+TEMPOS procs=16 total=69.436446 geracao=1.104584 distribuicao=1.501506 calculo=66.269212 coleta=0.561143
+CALC rank=0 host=atlantica05 linhas=313 tempo=65.908880
+CALC rank=1 host=atlantica05 linhas=313 tempo=65.330942
+CALC rank=2 host=atlantica05 linhas=313 tempo=65.566682
+CALC rank=3 host=atlantica05 linhas=313 tempo=65.547537
+CALC rank=4 host=atlantica05 linhas=313 tempo=65.463253
+CALC rank=5 host=atlantica05 linhas=313 tempo=65.526184
+CALC rank=6 host=atlantica05 linhas=313 tempo=65.539259
+CALC rank=7 host=atlantica05 linhas=313 tempo=65.455077
+CALC rank=8 host=atlantica05 linhas=312 tempo=66.269083
+CALC rank=9 host=atlantica05 linhas=312 tempo=66.177014
+CALC rank=10 host=atlantica05 linhas=312 tempo=66.212293
+CALC rank=11 host=atlantica05 linhas=312 tempo=66.243917
+CALC rank=12 host=atlantica05 linhas=312 tempo=66.240274
+CALC rank=13 host=atlantica05 linhas=312 tempo=66.203162
+CALC rank=14 host=atlantica05 linhas=312 tempo=66.203135
+CALC rank=15 host=atlantica05 linhas=312 tempo=66.213108
+CALC_RESUMO min=65.330942 max=66.269083 desbalanceamento=1.0144
+== Repetição 5
+Paralelo: N=5000, processos=16, host=atlantica05
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+TEMPOS procs=16 total=69.371519 geracao=1.106187 distribuicao=1.505331 calculo=66.182270 coleta=0.577730
+CALC rank=0 host=atlantica05 linhas=313 tempo=65.982987
+CALC rank=1 host=atlantica05 linhas=313 tempo=65.397712
+CALC rank=2 host=atlantica05 linhas=313 tempo=65.626311
+CALC rank=3 host=atlantica05 linhas=313 tempo=65.643399
+CALC rank=4 host=atlantica05 linhas=313 tempo=65.515706
+CALC rank=5 host=atlantica05 linhas=313 tempo=65.598439
+CALC rank=6 host=atlantica05 linhas=313 tempo=65.595885
+CALC rank=7 host=atlantica05 linhas=313 tempo=65.596928
+CALC rank=8 host=atlantica05 linhas=312 tempo=66.129908
+CALC rank=9 host=atlantica05 linhas=312 tempo=66.052771
+CALC rank=10 host=atlantica05 linhas=312 tempo=66.153623
+CALC rank=11 host=atlantica05 linhas=312 tempo=66.164404
+CALC rank=12 host=atlantica05 linhas=312 tempo=66.182170
+CALC rank=13 host=atlantica05 linhas=312 tempo=66.173524
+CALC rank=14 host=atlantica05 linhas=312 tempo=66.158468
+CALC rank=15 host=atlantica05 linhas=312 tempo=66.105104
+CALC_RESUMO min=65.397712 max=66.182170 desbalanceamento=1.0120
+== Repetição 6
+Paralelo: N=5000, processos=16, host=atlantica05
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+TEMPOS procs=16 total=69.369277 geracao=1.106927 distribuicao=1.504828 calculo=66.217540 coleta=0.539982
+CALC rank=0 host=atlantica05 linhas=313 tempo=65.969670
+CALC rank=1 host=atlantica05 linhas=313 tempo=65.341356
+CALC rank=2 host=atlantica05 linhas=313 tempo=65.575096
+CALC rank=3 host=atlantica05 linhas=313 tempo=65.624856
+CALC rank=4 host=atlantica05 linhas=313 tempo=65.570065
+CALC rank=5 host=atlantica05 linhas=313 tempo=65.577433
+CALC rank=6 host=atlantica05 linhas=313 tempo=65.610113
+CALC rank=7 host=atlantica05 linhas=313 tempo=65.584019
+CALC rank=8 host=atlantica05 linhas=312 tempo=66.199953
+CALC rank=9 host=atlantica05 linhas=312 tempo=66.109537
+CALC rank=10 host=atlantica05 linhas=312 tempo=66.127974
+CALC rank=11 host=atlantica05 linhas=312 tempo=66.129182
+CALC rank=12 host=atlantica05 linhas=312 tempo=66.217425
+CALC rank=13 host=atlantica05 linhas=312 tempo=66.198238
+CALC rank=14 host=atlantica05 linhas=312 tempo=66.151649
+CALC rank=15 host=atlantica05 linhas=312 tempo=66.138965
+CALC_RESUMO min=65.341356 max=66.217425 desbalanceamento=1.0134
+== Repetição 7
+Paralelo: N=5000, processos=16, host=atlantica05
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+TEMPOS procs=16 total=69.339844 geracao=1.105339 distribuicao=1.507862 calculo=66.173152 coleta=0.553492
+CALC rank=0 host=atlantica05 linhas=313 tempo=66.056721
+CALC rank=1 host=atlantica05 linhas=313 tempo=65.404340
+CALC rank=2 host=atlantica05 linhas=313 tempo=65.658045
+CALC rank=3 host=atlantica05 linhas=313 tempo=65.701496
+CALC rank=4 host=atlantica05 linhas=313 tempo=65.719807
+CALC rank=5 host=atlantica05 linhas=313 tempo=65.708532
+CALC rank=6 host=atlantica05 linhas=313 tempo=65.722908
+CALC rank=7 host=atlantica05 linhas=313 tempo=65.617017
+CALC rank=8 host=atlantica05 linhas=312 tempo=66.144685
+CALC rank=9 host=atlantica05 linhas=312 tempo=66.110829
+CALC rank=10 host=atlantica05 linhas=312 tempo=66.122837
+CALC rank=11 host=atlantica05 linhas=312 tempo=66.141541
+CALC rank=12 host=atlantica05 linhas=312 tempo=66.173052
+CALC rank=13 host=atlantica05 linhas=312 tempo=66.148623
+CALC rank=14 host=atlantica05 linhas=312 tempo=66.120068
+CALC rank=15 host=atlantica05 linhas=312 tempo=66.152043
+CALC_RESUMO min=65.404340 max=66.173052 desbalanceamento=1.0118
+== Repetição 8
+Paralelo: N=5000, processos=16, host=atlantica05
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+TEMPOS procs=16 total=69.406112 geracao=1.103254 distribuicao=1.505363 calculo=66.226959 coleta=0.570536
+CALC rank=0 host=atlantica05 linhas=313 tempo=66.026627
+CALC rank=1 host=atlantica05 linhas=313 tempo=65.423276
+CALC rank=2 host=atlantica05 linhas=313 tempo=65.655006
+CALC rank=3 host=atlantica05 linhas=313 tempo=65.608838
+CALC rank=4 host=atlantica05 linhas=313 tempo=65.553562
+CALC rank=5 host=atlantica05 linhas=313 tempo=65.665055
+CALC rank=6 host=atlantica05 linhas=313 tempo=65.645646
+CALC rank=7 host=atlantica05 linhas=313 tempo=65.627029
+CALC rank=8 host=atlantica05 linhas=312 tempo=66.173564
+CALC rank=9 host=atlantica05 linhas=312 tempo=66.140859
+CALC rank=10 host=atlantica05 linhas=312 tempo=66.226823
+CALC rank=11 host=atlantica05 linhas=312 tempo=66.223654
+CALC rank=12 host=atlantica05 linhas=312 tempo=66.222020
+CALC rank=13 host=atlantica05 linhas=312 tempo=66.162040
+CALC rank=14 host=atlantica05 linhas=312 tempo=66.209519
+CALC rank=15 host=atlantica05 linhas=312 tempo=66.192441
+CALC_RESUMO min=65.423276 max=66.226823 desbalanceamento=1.0123
+== Repetição 9
+Paralelo: N=5000, processos=16, host=atlantica05
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+TEMPOS procs=16 total=69.416158 geracao=1.112401 distribuicao=1.505141 calculo=66.216654 coleta=0.581962
+CALC rank=0 host=atlantica05 linhas=313 tempo=65.980403
+CALC rank=1 host=atlantica05 linhas=313 tempo=65.309872
+CALC rank=2 host=atlantica05 linhas=313 tempo=65.582287
+CALC rank=3 host=atlantica05 linhas=313 tempo=65.620952
+CALC rank=4 host=atlantica05 linhas=313 tempo=65.609854
+CALC rank=5 host=atlantica05 linhas=313 tempo=65.625137
+CALC rank=6 host=atlantica05 linhas=313 tempo=65.547194
+CALC rank=7 host=atlantica05 linhas=313 tempo=65.640588
+CALC rank=8 host=atlantica05 linhas=312 tempo=66.216513
+CALC rank=9 host=atlantica05 linhas=312 tempo=66.105007
+CALC rank=10 host=atlantica05 linhas=312 tempo=66.167103
+CALC rank=11 host=atlantica05 linhas=312 tempo=66.147583
+CALC rank=12 host=atlantica05 linhas=312 tempo=66.189682
+CALC rank=13 host=atlantica05 linhas=312 tempo=66.118642
+CALC rank=14 host=atlantica05 linhas=312 tempo=66.097812
+CALC rank=15 host=atlantica05 linhas=312 tempo=66.173040
+CALC_RESUMO min=65.309872 max=66.216513 desbalanceamento=1.0139
+== Repetição 10
+Paralelo: N=5000, processos=16, host=atlantica05
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+TEMPOS procs=16 total=69.440014 geracao=1.102615 distribuicao=1.503057 calculo=66.255336 coleta=0.579007
+CALC rank=0 host=atlantica05 linhas=313 tempo=66.019944
+CALC rank=1 host=atlantica05 linhas=313 tempo=65.461232
+CALC rank=2 host=atlantica05 linhas=313 tempo=65.661421
+CALC rank=3 host=atlantica05 linhas=313 tempo=65.678077
+CALC rank=4 host=atlantica05 linhas=313 tempo=65.639328
+CALC rank=5 host=atlantica05 linhas=313 tempo=65.632465
+CALC rank=6 host=atlantica05 linhas=313 tempo=65.598359
+CALC rank=7 host=atlantica05 linhas=313 tempo=65.654691
+CALC rank=8 host=atlantica05 linhas=312 tempo=66.228334
+CALC rank=9 host=atlantica05 linhas=312 tempo=66.124438
+CALC rank=10 host=atlantica05 linhas=312 tempo=66.222192
+CALC rank=11 host=atlantica05 linhas=312 tempo=66.188450
+CALC rank=12 host=atlantica05 linhas=312 tempo=66.197633
+CALC rank=13 host=atlantica05 linhas=312 tempo=66.172618
+CALC rank=14 host=atlantica05 linhas=312 tempo=66.241213
+CALC rank=15 host=atlantica05 linhas=312 tempo=66.255220
+CALC_RESUMO min=65.461232 max=66.255220 desbalanceamento=1.0121
+Fim:    Sun Nov 29 16:58:53 -03 2026

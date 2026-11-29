@@ -1,0 +1,125 @@
+Início: Sun Nov 29 15:39:38 -03 2026
+Job:    48267
+Nós:    atlantica09
+CONFIG nodes=1 ppn=2 procs=2
+== Repetição 1
+Paralelo: N=500, processos=2, host=atlantica09
+Verificação:
+  C[0][0]     = 125.948147746505057
+  C[0][N-1]   = 120.388294978195532
+  C[N-1][0]   = 127.910007649094666
+  C[N-1][N-1] = 125.410179975843832
+  Checksum    = 31362491.152585014700890
+TEMPOS procs=2 total=0.092489 geracao=0.009020 distribuicao=0.002033 calculo=0.080823 coleta=0.000614
+CALC rank=0 host=atlantica09 linhas=250 tempo=0.080815
+CALC rank=1 host=atlantica09 linhas=250 tempo=0.080255
+CALC_RESUMO min=0.080255 max=0.080815 desbalanceamento=1.0070
+== Repetição 2
+Paralelo: N=500, processos=2, host=atlantica09
+Verificação:
+  C[0][0]     = 125.948147746505057
+  C[0][N-1]   = 120.388294978195532
+  C[N-1][0]   = 127.910007649094666
+  C[N-1][N-1] = 125.410179975843832
+  Checksum    = 31362491.152585014700890
+TEMPOS procs=2 total=0.092364 geracao=0.008850 distribuicao=0.001833 calculo=0.081078 coleta=0.000603
+CALC rank=0 host=atlantica09 linhas=250 tempo=0.081070
+CALC rank=1 host=atlantica09 linhas=250 tempo=0.080622
+CALC_RESUMO min=0.080622 max=0.081070 desbalanceamento=1.0055
+== Repetição 3
+Paralelo: N=500, processos=2, host=atlantica09
+Verificação:
+  C[0][0]     = 125.948147746505057
+  C[0][N-1]   = 120.388294978195532
+  C[N-1][0]   = 127.910007649094666
+  C[N-1][N-1] = 125.410179975843832
+  Checksum    = 31362491.152585014700890
+TEMPOS procs=2 total=0.092924 geracao=0.010478 distribuicao=0.001785 calculo=0.080367 coleta=0.000294
+CALC rank=0 host=atlantica09 linhas=250 tempo=0.079422
+CALC rank=1 host=atlantica09 linhas=250 tempo=0.080357
+CALC_RESUMO min=0.079422 max=0.080357 desbalanceamento=1.0118
+== Repetição 4
+Paralelo: N=500, processos=2, host=atlantica09
+Verificação:
+  C[0][0]     = 125.948147746505057
+  C[0][N-1]   = 120.388294978195532
+  C[N-1][0]   = 127.910007649094666
+  C[N-1][N-1] = 125.410179975843832
+  Checksum    = 31362491.152585014700890
+TEMPOS procs=2 total=0.093113 geracao=0.009302 distribuicao=0.001798 calculo=0.081397 coleta=0.000616
+CALC rank=0 host=atlantica09 linhas=250 tempo=0.081389
+CALC rank=1 host=atlantica09 linhas=250 tempo=0.080895
+CALC_RESUMO min=0.080895 max=0.081389 desbalanceamento=1.0061
+== Repetição 5
+Paralelo: N=500, processos=2, host=atlantica09
+Verificação:
+  C[0][0]     = 125.948147746505057
+  C[0][N-1]   = 120.388294978195532
+  C[N-1][0]   = 127.910007649094666
+  C[N-1][N-1] = 125.410179975843832
+  Checksum    = 31362491.152585014700890
+TEMPOS procs=2 total=0.093236 geracao=0.009352 distribuicao=0.001902 calculo=0.081373 coleta=0.000608
+CALC rank=0 host=atlantica09 linhas=250 tempo=0.081365
+CALC rank=1 host=atlantica09 linhas=250 tempo=0.080618
+CALC_RESUMO min=0.080618 max=0.081365 desbalanceamento=1.0093
+== Repetição 6
+Paralelo: N=500, processos=2, host=atlantica09
+Verificação:
+  C[0][0]     = 125.948147746505057
+  C[0][N-1]   = 120.388294978195532
+  C[N-1][0]   = 127.910007649094666
+  C[N-1][N-1] = 125.410179975843832
+  Checksum    = 31362491.152585014700890
+TEMPOS procs=2 total=0.094230 geracao=0.009887 distribuicao=0.001713 calculo=0.082018 coleta=0.000611
+CALC rank=0 host=atlantica09 linhas=250 tempo=0.082009
+CALC rank=1 host=atlantica09 linhas=250 tempo=0.081244
+CALC_RESUMO min=0.081244 max=0.082009 desbalanceamento=1.0094
+== Repetição 7
+Paralelo: N=500, processos=2, host=atlantica09
+Verificação:
+  C[0][0]     = 125.948147746505057
+  C[0][N-1]   = 120.388294978195532
+  C[N-1][0]   = 127.910007649094666
+  C[N-1][N-1] = 125.410179975843832
+  Checksum    = 31362491.152585014700890
+TEMPOS procs=2 total=0.092626 geracao=0.008982 distribuicao=0.001940 calculo=0.081094 coleta=0.000610
+CALC rank=0 host=atlantica09 linhas=250 tempo=0.081085
+CALC rank=1 host=atlantica09 linhas=250 tempo=0.080499
+CALC_RESUMO min=0.080499 max=0.081085 desbalanceamento=1.0073
+== Repetição 8
+Paralelo: N=500, processos=2, host=atlantica09
+Verificação:
+  C[0][0]     = 125.948147746505057
+  C[0][N-1]   = 120.388294978195532
+  C[N-1][0]   = 127.910007649094666
+  C[N-1][N-1] = 125.410179975843832
+  Checksum    = 31362491.152585014700890
+TEMPOS procs=2 total=0.101191 geracao=0.009591 distribuicao=0.009450 calculo=0.081538 coleta=0.000611
+CALC rank=0 host=atlantica09 linhas=250 tempo=0.081530
+CALC rank=1 host=atlantica09 linhas=250 tempo=0.079902
+CALC_RESUMO min=0.079902 max=0.081530 desbalanceamento=1.0204
+== Repetição 9
+Paralelo: N=500, processos=2, host=atlantica09
+Verificação:
+  C[0][0]     = 125.948147746505057
+  C[0][N-1]   = 120.388294978195532
+  C[N-1][0]   = 127.910007649094666
+  C[N-1][N-1] = 125.410179975843832
+  Checksum    = 31362491.152585014700890
+TEMPOS procs=2 total=0.092632 geracao=0.009329 distribuicao=0.001843 calculo=0.080847 coleta=0.000613
+CALC rank=0 host=atlantica09 linhas=250 tempo=0.080838
+CALC rank=1 host=atlantica09 linhas=250 tempo=0.080494
+CALC_RESUMO min=0.080494 max=0.080838 desbalanceamento=1.0043
+== Repetição 10
+Paralelo: N=500, processos=2, host=atlantica09
+Verificação:
+  C[0][0]     = 125.948147746505057
+  C[0][N-1]   = 120.388294978195532
+  C[N-1][0]   = 127.910007649094666
+  C[N-1][N-1] = 125.410179975843832
+  Checksum    = 31362491.152585014700890
+TEMPOS procs=2 total=0.093874 geracao=0.009300 distribuicao=0.001833 calculo=0.082130 coleta=0.000610
+CALC rank=0 host=atlantica09 linhas=250 tempo=0.082114
+CALC rank=1 host=atlantica09 linhas=250 tempo=0.081120
+CALC_RESUMO min=0.081120 max=0.082114 desbalanceamento=1.0123
+Fim:    Sun Nov 29 15:39:40 -03 2026

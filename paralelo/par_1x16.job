@@ -1,0 +1,28 @@
+#!/bin/bash
+#SBATCH -J par_1x16
+#SBATCH -N 1
+#SBATCH --ntasks-per-node=16
+#SBATCH --exclusive
+#SBATCH --export=ALL
+#SBATCH --no-requeue
+#SBATCH -t 00:45:00
+#SBATCH -o %x.%j.out
+
+# Versão paralela: 1 nó(s) x 16 processos por nó = 16 processos, 10 repetições, N = 5000.
+# Compilar antes, no frontend (go build -o paralelo .), e submeter de dentro de paralelo/:
+#   sbatch par_1x16.job
+# Teste rápido (não é medição):  sbatch par_1x16.job -n 500
+
+export PATH=/LADAPPs/OpenMPI/openmpi-4.1.1/bin:$PATH
+
+echo "Início: $(date)"
+echo "Job:    $SLURM_JOB_ID"
+echo "Nós:    $SLURM_JOB_NODELIST"
+echo "CONFIG nodes=1 ppn=16 procs=16"
+
+for r in $(seq 1 10); do
+  echo "== Repetição $r"
+  mpirun -np 16 --map-by ppr:16:node --bind-to hwthread ./paralelo "$@"
+done
+
+echo "Fim:    $(date)"

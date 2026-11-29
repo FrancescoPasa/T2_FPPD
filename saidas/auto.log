@@ -1,0 +1,731 @@
+##### auto.sh iniciado em Sun Nov 29 15:50:51 -03 2026
+----- Sun Nov 29 15:50:51 -03 2026
+=== Fila ===
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48269 LAD_geral sequenci fppd3201  R       7:26      1 atlantica05
+             48270 LAD_geral  par_1x2 fppd3201  R       7:26      1 atlantica07
+
+=== Resultados ===
+sequencial.48269.out: 2/10 repetições (N=5000 em 3), incompleto
+par_1x2.48270.out: 3/10 repetições (N=5000 em 3), incompleto
+
+=== Submissões ===
+Ainda faltam submeter: 1x4 1x6 1x8 2x8 4x8 2x4 4x2 1x16 1x32
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48269 LAD_geral sequenci fppd3201  R       7:26      1 atlantica05
+             48270 LAD_geral  par_1x2 fppd3201  R       7:26      1 atlantica07
+----- Sun Nov 29 15:52:51 -03 2026
+=== Fila ===
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48269 LAD_geral sequenci fppd3201  R       9:26      1 atlantica05
+             48270 LAD_geral  par_1x2 fppd3201  R       9:26      1 atlantica07
+
+=== Resultados ===
+sequencial.48269.out: 3/10 repetições (N=5000 em 4), incompleto
+par_1x2.48270.out: 4/10 repetições (N=5000 em 4), incompleto
+
+=== Submissões ===
+Ainda faltam submeter: 1x4 1x6 1x8 2x8 4x8 2x4 4x2 1x16 1x32
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48269 LAD_geral sequenci fppd3201  R       9:26      1 atlantica05
+             48270 LAD_geral  par_1x2 fppd3201  R       9:26      1 atlantica07
+----- Sun Nov 29 15:54:51 -03 2026
+=== Fila ===
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48269 LAD_geral sequenci fppd3201  R      11:26      1 atlantica05
+             48270 LAD_geral  par_1x2 fppd3201  R      11:26      1 atlantica07
+
+=== Resultados ===
+sequencial.48269.out: 3/10 repetições (N=5000 em 4), incompleto
+par_1x2.48270.out: 5/10 repetições (N=5000 em 5), incompleto
+
+=== Submissões ===
+Ainda faltam submeter: 1x4 1x6 1x8 2x8 4x8 2x4 4x2 1x16 1x32
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48269 LAD_geral sequenci fppd3201  R      11:27      1 atlantica05
+             48270 LAD_geral  par_1x2 fppd3201  R      11:27      1 atlantica07
+----- Sun Nov 29 15:56:52 -03 2026
+=== Fila ===
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48269 LAD_geral sequenci fppd3201  R      13:27      1 atlantica05
+             48270 LAD_geral  par_1x2 fppd3201  R      13:27      1 atlantica07
+
+=== Resultados ===
+sequencial.48269.out: 4/10 repetições (N=5000 em 5), incompleto
+par_1x2.48270.out: 6/10 repetições (N=5000 em 6), incompleto
+
+=== Submissões ===
+Ainda faltam submeter: 1x4 1x6 1x8 2x8 4x8 2x4 4x2 1x16 1x32
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48269 LAD_geral sequenci fppd3201  R      13:27      1 atlantica05
+             48270 LAD_geral  par_1x2 fppd3201  R      13:27      1 atlantica07
+----- Sun Nov 29 15:58:52 -03 2026
+=== Fila ===
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48269 LAD_geral sequenci fppd3201  R      15:27      1 atlantica05
+             48270 LAD_geral  par_1x2 fppd3201  R      15:27      1 atlantica07
+
+=== Resultados ===
+sequencial.48269.out: 5/10 repetições (N=5000 em 6), incompleto
+par_1x2.48270.out: 7/10 repetições (N=5000 em 7), incompleto
+
+=== Submissões ===
+Ainda faltam submeter: 1x4 1x6 1x8 2x8 4x8 2x4 4x2 1x16 1x32
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48269 LAD_geral sequenci fppd3201  R      15:28      1 atlantica05
+             48270 LAD_geral  par_1x2 fppd3201  R      15:28      1 atlantica07
+----- Sun Nov 29 16:00:53 -03 2026
+=== Fila ===
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48269 LAD_geral sequenci fppd3201  R      17:28      1 atlantica05
+             48270 LAD_geral  par_1x2 fppd3201  R      17:28      1 atlantica07
+
+=== Resultados ===
+sequencial.48269.out: 6/10 repetições (N=5000 em 6), incompleto
+par_1x2.48270.out: 8/10 repetições (N=5000 em 8), incompleto
+
+=== Submissões ===
+Ainda faltam submeter: 1x4 1x6 1x8 2x8 4x8 2x4 4x2 1x16 1x32
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48269 LAD_geral sequenci fppd3201  R      17:28      1 atlantica05
+             48270 LAD_geral  par_1x2 fppd3201  R      17:28      1 atlantica07
+----- Sun Nov 29 16:02:53 -03 2026
+=== Fila ===
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48269 LAD_geral sequenci fppd3201  R      19:28      1 atlantica05
+             48270 LAD_geral  par_1x2 fppd3201  R      19:28      1 atlantica07
+
+=== Resultados ===
+sequencial.48269.out: 6/10 repetições (N=5000 em 7), incompleto
+par_1x2.48270.out: 9/10 repetições (N=5000 em 9), incompleto
+
+=== Submissões ===
+Ainda faltam submeter: 1x4 1x6 1x8 2x8 4x8 2x4 4x2 1x16 1x32
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48269 LAD_geral sequenci fppd3201  R      19:28      1 atlantica05
+             48270 LAD_geral  par_1x2 fppd3201  R      19:28      1 atlantica07
+----- Sun Nov 29 16:04:53 -03 2026
+=== Fila ===
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48269 LAD_geral sequenci fppd3201  R      21:28      1 atlantica05
+             48270 LAD_geral  par_1x2 fppd3201  R      21:28      1 atlantica07
+
+=== Resultados ===
+sequencial.48269.out: 7/10 repetições (N=5000 em 8), incompleto
+par_1x2.48270.out: 9/10 repetições (N=5000 em 9), incompleto
+
+=== Submissões ===
+Ainda faltam submeter: 1x4 1x6 1x8 2x8 4x8 2x4 4x2 1x16 1x32
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48269 LAD_geral sequenci fppd3201  R      21:29      1 atlantica05
+             48270 LAD_geral  par_1x2 fppd3201  R      21:29      1 atlantica07
+----- Sun Nov 29 16:06:54 -03 2026
+=== Fila ===
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48269 LAD_geral sequenci fppd3201  R      23:29      1 atlantica05
+
+=== Resultados ===
+sequencial.48269.out: 8/10 repetições (N=5000 em 8), incompleto
+par_1x2.48270.out: 10/10 repetições (N=5000 em 10), terminou
+
+=== Submissões ===
+Submitted batch job 48285
+Ainda faltam submeter: 1x6 1x8 2x8 4x8 2x4 4x2 1x16 1x32
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48285 LAD_geral  par_1x4 fppd3201 PD       0:00      1 (None)
+             48269 LAD_geral sequenci fppd3201  R      23:29      1 atlantica05
+----- Sun Nov 29 16:08:54 -03 2026
+=== Fila ===
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48269 LAD_geral sequenci fppd3201  R      25:29      1 atlantica05
+             48285 LAD_geral  par_1x4 fppd3201  R       1:59      1 atlantica15
+
+=== Resultados ===
+sequencial.48269.out: 8/10 repetições (N=5000 em 9), incompleto
+par_1x2.48270.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x4.48285.out: 1/10 repetições (N=5000 em 1), incompleto
+
+=== Submissões ===
+Ainda faltam submeter: 1x6 1x8 2x8 4x8 2x4 4x2 1x16 1x32
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48269 LAD_geral sequenci fppd3201  R      25:29      1 atlantica05
+             48285 LAD_geral  par_1x4 fppd3201  R       1:59      1 atlantica15
+----- Sun Nov 29 16:10:54 -03 2026
+=== Fila ===
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48269 LAD_geral sequenci fppd3201  R      27:29      1 atlantica05
+             48285 LAD_geral  par_1x4 fppd3201  R       3:59      1 atlantica15
+
+=== Resultados ===
+sequencial.48269.out: 9/10 repetições (N=5000 em 10), incompleto
+par_1x2.48270.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x4.48285.out: 3/10 repetições (N=5000 em 3), incompleto
+
+=== Submissões ===
+Ainda faltam submeter: 1x6 1x8 2x8 4x8 2x4 4x2 1x16 1x32
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48269 LAD_geral sequenci fppd3201  R      27:30      1 atlantica05
+             48285 LAD_geral  par_1x4 fppd3201  R       4:00      1 atlantica15
+----- Sun Nov 29 16:12:55 -03 2026
+=== Fila ===
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48285 LAD_geral  par_1x4 fppd3201  R       6:00      1 atlantica15
+
+=== Resultados ===
+sequencial.48269.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x2.48270.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x4.48285.out: 4/10 repetições (N=5000 em 4), incompleto
+
+=== Submissões ===
+Submitted batch job 48288
+Ainda faltam submeter: 1x8 2x8 4x8 2x4 4x2 1x16 1x32
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48288 LAD_geral  par_1x6 fppd3201 PD       0:00      1 (None)
+             48285 LAD_geral  par_1x4 fppd3201  R       6:00      1 atlantica15
+----- Sun Nov 29 16:14:55 -03 2026
+=== Fila ===
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48285 LAD_geral  par_1x4 fppd3201  R       8:00      1 atlantica15
+             48288 LAD_geral  par_1x6 fppd3201  R       2:00      1 atlantica05
+
+=== Resultados ===
+sequencial.48269.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x2.48270.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x4.48285.out: 6/10 repetições (N=5000 em 6), incompleto
+par_1x6.48288.out: 1/10 repetições (N=5000 em 1), incompleto
+
+=== Submissões ===
+Ainda faltam submeter: 1x8 2x8 4x8 2x4 4x2 1x16 1x32
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48285 LAD_geral  par_1x4 fppd3201  R       8:00      1 atlantica15
+             48288 LAD_geral  par_1x6 fppd3201  R       2:00      1 atlantica05
+----- Sun Nov 29 16:16:55 -03 2026
+=== Fila ===
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48285 LAD_geral  par_1x4 fppd3201  R      10:00      1 atlantica15
+             48288 LAD_geral  par_1x6 fppd3201  R       4:00      1 atlantica05
+
+=== Resultados ===
+sequencial.48269.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x2.48270.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x4.48285.out: 8/10 repetições (N=5000 em 8), incompleto
+par_1x6.48288.out: 2/10 repetições (N=5000 em 2), incompleto
+
+=== Submissões ===
+Ainda faltam submeter: 1x8 2x8 4x8 2x4 4x2 1x16 1x32
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48285 LAD_geral  par_1x4 fppd3201  R      10:01      1 atlantica15
+             48288 LAD_geral  par_1x6 fppd3201  R       4:01      1 atlantica05
+----- Sun Nov 29 16:18:56 -03 2026
+=== Fila ===
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48285 LAD_geral  par_1x4 fppd3201  R      12:01      1 atlantica15
+             48288 LAD_geral  par_1x6 fppd3201  R       6:01      1 atlantica05
+
+=== Resultados ===
+sequencial.48269.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x2.48270.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x4.48285.out: 9/10 repetições (N=5000 em 9), incompleto
+par_1x6.48288.out: 4/10 repetições (N=5000 em 4), incompleto
+
+=== Submissões ===
+Ainda faltam submeter: 1x8 2x8 4x8 2x4 4x2 1x16 1x32
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48285 LAD_geral  par_1x4 fppd3201  R      12:01      1 atlantica15
+             48288 LAD_geral  par_1x6 fppd3201  R       6:01      1 atlantica05
+----- Sun Nov 29 16:20:56 -03 2026
+=== Fila ===
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48288 LAD_geral  par_1x6 fppd3201  R       8:01      1 atlantica05
+
+=== Resultados ===
+sequencial.48269.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x2.48270.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x4.48285.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x6.48288.out: 5/10 repetições (N=5000 em 5), incompleto
+
+=== Submissões ===
+Submitted batch job 48293
+Ainda faltam submeter: 2x8 4x8 2x4 4x2 1x16 1x32
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48293 LAD_geral  par_1x8 fppd3201 PD       0:00      1 (None)
+             48288 LAD_geral  par_1x6 fppd3201  R       8:01      1 atlantica05
+----- Sun Nov 29 16:22:56 -03 2026
+=== Fila ===
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48288 LAD_geral  par_1x6 fppd3201  R      10:01      1 atlantica05
+             48293 LAD_geral  par_1x8 fppd3201  R       1:59      1 atlantica08
+
+=== Resultados ===
+sequencial.48269.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x2.48270.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x4.48285.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x6.48288.out: 7/10 repetições (N=5000 em 7), incompleto
+par_1x8.48293.out: 1/10 repetições (N=5000 em 1), incompleto
+
+=== Submissões ===
+Ainda faltam submeter: 2x8 4x8 2x4 4x2 1x16 1x32
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48288 LAD_geral  par_1x6 fppd3201  R      10:02      1 atlantica05
+             48293 LAD_geral  par_1x8 fppd3201  R       2:00      1 atlantica08
+----- Sun Nov 29 16:24:57 -03 2026
+=== Fila ===
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48288 LAD_geral  par_1x6 fppd3201  R      12:02      1 atlantica05
+             48293 LAD_geral  par_1x8 fppd3201  R       4:00      1 atlantica08
+
+=== Resultados ===
+sequencial.48269.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x2.48270.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x4.48285.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x6.48288.out: 8/10 repetições (N=5000 em 8), incompleto
+par_1x8.48293.out: 3/10 repetições (N=5000 em 3), incompleto
+
+=== Submissões ===
+Ainda faltam submeter: 2x8 4x8 2x4 4x2 1x16 1x32
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48288 LAD_geral  par_1x6 fppd3201  R      12:02      1 atlantica05
+             48293 LAD_geral  par_1x8 fppd3201  R       4:00      1 atlantica08
+----- Sun Nov 29 16:26:57 -03 2026
+=== Fila ===
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48288 LAD_geral  par_1x6 fppd3201  R      14:02      1 atlantica05
+             48293 LAD_geral  par_1x8 fppd3201  R       6:00      1 atlantica08
+
+=== Resultados ===
+sequencial.48269.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x2.48270.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x4.48285.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x6.48288.out: 9/10 repetições (N=5000 em 9), incompleto
+par_1x8.48293.out: 5/10 repetições (N=5000 em 5), incompleto
+
+=== Submissões ===
+Ainda faltam submeter: 2x8 4x8 2x4 4x2 1x16 1x32
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48288 LAD_geral  par_1x6 fppd3201  R      14:02      1 atlantica05
+             48293 LAD_geral  par_1x8 fppd3201  R       6:00      1 atlantica08
+----- Sun Nov 29 16:28:57 -03 2026
+=== Fila ===
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48293 LAD_geral  par_1x8 fppd3201  R       8:00      1 atlantica08
+
+=== Resultados ===
+sequencial.48269.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x2.48270.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x4.48285.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x6.48288.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x8.48293.out: 7/10 repetições (N=5000 em 7), incompleto
+
+=== Submissões ===
+Submitted batch job 48297
+Ainda faltam submeter: 4x8 2x4 4x2 1x16 1x32
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48297 LAD_geral  par_2x8 fppd3201 PD       0:00      2 (None)
+             48293 LAD_geral  par_1x8 fppd3201  R       8:00      1 atlantica08
+----- Sun Nov 29 16:30:57 -03 2026
+=== Fila ===
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48293 LAD_geral  par_1x8 fppd3201  R      10:01      1 atlantica08
+             48297 LAD_geral  par_2x8 fppd3201  R       2:00      2 atlantica[05,16]
+
+=== Resultados ===
+sequencial.48269.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x2.48270.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x4.48285.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x6.48288.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x8.48293.out: 9/10 repetições (N=5000 em 9), incompleto
+par_2x8.48297.out: 3/10 repetições (N=5000 em 3), incompleto
+
+=== Submissões ===
+Ainda faltam submeter: 4x8 2x4 4x2 1x16 1x32
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48293 LAD_geral  par_1x8 fppd3201  R      10:01      1 atlantica08
+             48297 LAD_geral  par_2x8 fppd3201  R       2:00      2 atlantica[05,16]
+----- Sun Nov 29 16:32:58 -03 2026
+=== Fila ===
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48297 LAD_geral  par_2x8 fppd3201  R       4:00      2 atlantica[05,16]
+
+=== Resultados ===
+sequencial.48269.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x2.48270.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x4.48285.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x6.48288.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x8.48293.out: 10/10 repetições (N=5000 em 10), terminou
+par_2x8.48297.out: 7/10 repetições (N=5000 em 7), incompleto
+
+=== Submissões ===
+Submitted batch job 48301
+Ainda faltam submeter: 2x4 4x2 1x16 1x32
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48301 LAD_geral  par_4x8 fppd3201 PD       0:00      4 (Resources)
+             48297 LAD_geral  par_2x8 fppd3201  R       4:00      2 atlantica[05,16]
+----- Sun Nov 29 16:34:58 -03 2026
+=== Fila ===
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48301 LAD_geral  par_4x8 fppd3201  R       0:47      4 atlantica[03,06,14-15]
+
+=== Resultados ===
+sequencial.48269.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x2.48270.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x4.48285.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x6.48288.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x8.48293.out: 10/10 repetições (N=5000 em 10), terminou
+par_2x8.48297.out: 10/10 repetições (N=5000 em 10), terminou
+par_4x8.48301.out: 2/10 repetições (N=5000 em 2), incompleto
+
+=== Submissões ===
+Submitted batch job 48303
+Ainda faltam submeter: 4x2 1x16 1x32
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48303 LAD_geral  par_2x4 fppd3201 PD       0:00      2 (None)
+             48301 LAD_geral  par_4x8 fppd3201  R       0:47      4 atlantica[03,06,14-15]
+----- Sun Nov 29 16:36:58 -03 2026
+=== Fila ===
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48301 LAD_geral  par_4x8 fppd3201  R       2:47      4 atlantica[03,06,14-15]
+             48303 LAD_geral  par_2x4 fppd3201  R       1:59      2 atlantica[05,08]
+
+=== Resultados ===
+sequencial.48269.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x2.48270.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x4.48285.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x6.48288.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x8.48293.out: 10/10 repetições (N=5000 em 10), terminou
+par_2x4.48303.out: 1/10 repetições (N=5000 em 1), incompleto
+par_2x8.48297.out: 10/10 repetições (N=5000 em 10), terminou
+par_4x8.48301.out: 8/10 repetições (N=5000 em 8), incompleto
+
+=== Submissões ===
+Ainda faltam submeter: 4x2 1x16 1x32
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48301 LAD_geral  par_4x8 fppd3201  R       2:48      4 atlantica[03,06,14-15]
+             48303 LAD_geral  par_2x4 fppd3201  R       2:00      2 atlantica[05,08]
+----- Sun Nov 29 16:38:59 -03 2026
+=== Fila ===
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48303 LAD_geral  par_2x4 fppd3201  R       4:00      2 atlantica[05,08]
+
+=== Resultados ===
+sequencial.48269.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x2.48270.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x4.48285.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x6.48288.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x8.48293.out: 10/10 repetições (N=5000 em 10), terminou
+par_2x4.48303.out: 3/10 repetições (N=5000 em 3), incompleto
+par_2x8.48297.out: 10/10 repetições (N=5000 em 10), terminou
+par_4x8.48301.out: 10/10 repetições (N=5000 em 10), terminou
+
+=== Submissões ===
+Submitted batch job 48309
+Ainda faltam submeter: 1x16 1x32
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48309 LAD_geral  par_4x2 fppd3201 PD       0:00      4 (Resources)
+             48303 LAD_geral  par_2x4 fppd3201  R       4:00      2 atlantica[05,08]
+----- Sun Nov 29 16:40:59 -03 2026
+=== Fila ===
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48309 LAD_geral  par_4x2 fppd3201 PD       0:00      4 (Priority)
+             48303 LAD_geral  par_2x4 fppd3201  R       6:00      2 atlantica[05,08]
+
+=== Resultados ===
+sequencial.48269.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x2.48270.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x4.48285.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x6.48288.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x8.48293.out: 10/10 repetições (N=5000 em 10), terminou
+par_2x4.48303.out: 5/10 repetições (N=5000 em 5), incompleto
+par_2x8.48297.out: 10/10 repetições (N=5000 em 10), terminou
+par_4x8.48301.out: 10/10 repetições (N=5000 em 10), terminou
+
+=== Submissões ===
+Ainda faltam submeter: 1x16 1x32
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48309 LAD_geral  par_4x2 fppd3201 PD       0:00      4 (Priority)
+             48303 LAD_geral  par_2x4 fppd3201  R       6:00      2 atlantica[05,08]
+----- Sun Nov 29 16:42:59 -03 2026
+=== Fila ===
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48303 LAD_geral  par_2x4 fppd3201  R       8:00      2 atlantica[05,08]
+             48309 LAD_geral  par_4x2 fppd3201  R       0:50      4 atlantica[09-10,14-15]
+
+=== Resultados ===
+sequencial.48269.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x2.48270.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x4.48285.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x6.48288.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x8.48293.out: 10/10 repetições (N=5000 em 10), terminou
+par_2x4.48303.out: 7/10 repetições (N=5000 em 7), incompleto
+par_2x8.48297.out: 10/10 repetições (N=5000 em 10), terminou
+par_4x2.48309.out: 1/10 repetições (N=5000 em 1), incompleto
+par_4x8.48301.out: 10/10 repetições (N=5000 em 10), terminou
+
+=== Submissões ===
+Ainda faltam submeter: 1x16 1x32
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48303 LAD_geral  par_2x4 fppd3201  R       8:01      2 atlantica[05,08]
+             48309 LAD_geral  par_4x2 fppd3201  R       0:51      4 atlantica[09-10,14-15]
+----- Sun Nov 29 16:45:00 -03 2026
+=== Fila ===
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48303 LAD_geral  par_2x4 fppd3201  R      10:01      2 atlantica[05,08]
+             48309 LAD_geral  par_4x2 fppd3201  R       2:51      4 atlantica[09-10,14-15]
+
+=== Resultados ===
+sequencial.48269.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x2.48270.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x4.48285.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x6.48288.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x8.48293.out: 10/10 repetições (N=5000 em 10), terminou
+par_2x4.48303.out: 9/10 repetições (N=5000 em 9), incompleto
+par_2x8.48297.out: 10/10 repetições (N=5000 em 10), terminou
+par_4x2.48309.out: 4/10 repetições (N=5000 em 4), incompleto
+par_4x8.48301.out: 10/10 repetições (N=5000 em 10), terminou
+
+=== Submissões ===
+Ainda faltam submeter: 1x16 1x32
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48303 LAD_geral  par_2x4 fppd3201  R      10:01      2 atlantica[05,08]
+             48309 LAD_geral  par_4x2 fppd3201  R       2:51      4 atlantica[09-10,14-15]
+----- Sun Nov 29 16:47:00 -03 2026
+=== Fila ===
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48309 LAD_geral  par_4x2 fppd3201  R       4:51      4 atlantica[09-10,14-15]
+
+=== Resultados ===
+sequencial.48269.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x2.48270.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x4.48285.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x6.48288.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x8.48293.out: 10/10 repetições (N=5000 em 10), terminou
+par_2x4.48303.out: 10/10 repetições (N=5000 em 10), terminou
+par_2x8.48297.out: 10/10 repetições (N=5000 em 10), terminou
+par_4x2.48309.out: 8/10 repetições (N=5000 em 8), incompleto
+par_4x8.48301.out: 10/10 repetições (N=5000 em 10), terminou
+
+=== Submissões ===
+Submitted batch job 48315
+Ainda faltam submeter: 1x32
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48315 LAD_geral par_1x16 fppd3201 PD       0:00      1 (Priority)
+             48309 LAD_geral  par_4x2 fppd3201  R       4:51      4 atlantica[09-10,14-15]
+----- Sun Nov 29 16:49:00 -03 2026
+=== Fila ===
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48315 LAD_geral par_1x16 fppd3201  R       1:45      1 atlantica05
+
+=== Resultados ===
+sequencial.48269.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x16.48315.out: 1/10 repetições (N=5000 em 1), incompleto
+par_1x2.48270.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x4.48285.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x6.48288.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x8.48293.out: 10/10 repetições (N=5000 em 10), terminou
+par_2x4.48303.out: 10/10 repetições (N=5000 em 10), terminou
+par_2x8.48297.out: 10/10 repetições (N=5000 em 10), terminou
+par_4x2.48309.out: 10/10 repetições (N=5000 em 10), terminou
+par_4x8.48301.out: 10/10 repetições (N=5000 em 10), terminou
+
+=== Submissões ===
+Submitted batch job 48320
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48320 LAD_geral par_1x32 fppd3201 PD       0:00      1 (Priority)
+             48315 LAD_geral par_1x16 fppd3201  R       1:46      1 atlantica05
+----- Sun Nov 29 16:51:01 -03 2026
+=== Fila ===
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48315 LAD_geral par_1x16 fppd3201  R       3:46      1 atlantica05
+             48320 LAD_geral par_1x32 fppd3201  R       2:00      1 atlantica14
+
+=== Resultados ===
+sequencial.48269.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x16.48315.out: 3/10 repetições (N=5000 em 3), incompleto
+par_1x2.48270.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x32.48320.out: 1/10 repetições (N=5000 em 1), incompleto
+par_1x4.48285.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x6.48288.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x8.48293.out: 10/10 repetições (N=5000 em 10), terminou
+par_2x4.48303.out: 10/10 repetições (N=5000 em 10), terminou
+par_2x8.48297.out: 10/10 repetições (N=5000 em 10), terminou
+par_4x2.48309.out: 10/10 repetições (N=5000 em 10), terminou
+par_4x8.48301.out: 10/10 repetições (N=5000 em 10), terminou
+
+=== Submissões ===
+Todas as configurações já foram submetidas.
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48315 LAD_geral par_1x16 fppd3201  R       3:46      1 atlantica05
+             48320 LAD_geral par_1x32 fppd3201  R       2:00      1 atlantica14
+----- Sun Nov 29 16:53:01 -03 2026
+=== Fila ===
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48315 LAD_geral par_1x16 fppd3201  R       5:46      1 atlantica05
+             48320 LAD_geral par_1x32 fppd3201  R       4:00      1 atlantica14
+
+=== Resultados ===
+sequencial.48269.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x16.48315.out: 4/10 repetições (N=5000 em 4), incompleto
+par_1x2.48270.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x32.48320.out: 3/10 repetições (N=5000 em 3), incompleto
+par_1x4.48285.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x6.48288.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x8.48293.out: 10/10 repetições (N=5000 em 10), terminou
+par_2x4.48303.out: 10/10 repetições (N=5000 em 10), terminou
+par_2x8.48297.out: 10/10 repetições (N=5000 em 10), terminou
+par_4x2.48309.out: 10/10 repetições (N=5000 em 10), terminou
+par_4x8.48301.out: 10/10 repetições (N=5000 em 10), terminou
+
+=== Submissões ===
+Todas as configurações já foram submetidas.
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48315 LAD_geral par_1x16 fppd3201  R       5:46      1 atlantica05
+             48320 LAD_geral par_1x32 fppd3201  R       4:00      1 atlantica14
+----- Sun Nov 29 16:55:01 -03 2026
+=== Fila ===
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48315 LAD_geral par_1x16 fppd3201  R       7:46      1 atlantica05
+             48320 LAD_geral par_1x32 fppd3201  R       6:00      1 atlantica14
+
+=== Resultados ===
+sequencial.48269.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x16.48315.out: 6/10 repetições (N=5000 em 6), incompleto
+par_1x2.48270.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x32.48320.out: 4/10 repetições (N=5000 em 4), incompleto
+par_1x4.48285.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x6.48288.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x8.48293.out: 10/10 repetições (N=5000 em 10), terminou
+par_2x4.48303.out: 10/10 repetições (N=5000 em 10), terminou
+par_2x8.48297.out: 10/10 repetições (N=5000 em 10), terminou
+par_4x2.48309.out: 10/10 repetições (N=5000 em 10), terminou
+par_4x8.48301.out: 10/10 repetições (N=5000 em 10), terminou
+
+=== Submissões ===
+Todas as configurações já foram submetidas.
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48315 LAD_geral par_1x16 fppd3201  R       7:46      1 atlantica05
+             48320 LAD_geral par_1x32 fppd3201  R       6:00      1 atlantica14
+----- Sun Nov 29 16:57:01 -03 2026
+=== Fila ===
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48315 LAD_geral par_1x16 fppd3201  R       9:46      1 atlantica05
+             48320 LAD_geral par_1x32 fppd3201  R       8:00      1 atlantica14
+
+=== Resultados ===
+sequencial.48269.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x16.48315.out: 8/10 repetições (N=5000 em 8), incompleto
+par_1x2.48270.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x32.48320.out: 6/10 repetições (N=5000 em 6), incompleto
+par_1x4.48285.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x6.48288.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x8.48293.out: 10/10 repetições (N=5000 em 10), terminou
+par_2x4.48303.out: 10/10 repetições (N=5000 em 10), terminou
+par_2x8.48297.out: 10/10 repetições (N=5000 em 10), terminou
+par_4x2.48309.out: 10/10 repetições (N=5000 em 10), terminou
+par_4x8.48301.out: 10/10 repetições (N=5000 em 10), terminou
+
+=== Submissões ===
+Todas as configurações já foram submetidas.
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48315 LAD_geral par_1x16 fppd3201  R       9:47      1 atlantica05
+             48320 LAD_geral par_1x32 fppd3201  R       8:01      1 atlantica14
+----- Sun Nov 29 16:59:02 -03 2026
+=== Fila ===
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48320 LAD_geral par_1x32 fppd3201  R      10:01      1 atlantica14
+
+=== Resultados ===
+sequencial.48269.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x16.48315.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x2.48270.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x32.48320.out: 7/10 repetições (N=5000 em 7), incompleto
+par_1x4.48285.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x6.48288.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x8.48293.out: 10/10 repetições (N=5000 em 10), terminou
+par_2x4.48303.out: 10/10 repetições (N=5000 em 10), terminou
+par_2x8.48297.out: 10/10 repetições (N=5000 em 10), terminou
+par_4x2.48309.out: 10/10 repetições (N=5000 em 10), terminou
+par_4x8.48301.out: 10/10 repetições (N=5000 em 10), terminou
+
+=== Submissões ===
+Todas as configurações já foram submetidas.
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48320 LAD_geral par_1x32 fppd3201  R      10:01      1 atlantica14
+----- Sun Nov 29 17:01:02 -03 2026
+=== Fila ===
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48320 LAD_geral par_1x32 fppd3201  R      12:01      1 atlantica14
+
+=== Resultados ===
+sequencial.48269.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x16.48315.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x2.48270.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x32.48320.out: 9/10 repetições (N=5000 em 9), incompleto
+par_1x4.48285.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x6.48288.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x8.48293.out: 10/10 repetições (N=5000 em 10), terminou
+par_2x4.48303.out: 10/10 repetições (N=5000 em 10), terminou
+par_2x8.48297.out: 10/10 repetições (N=5000 em 10), terminou
+par_4x2.48309.out: 10/10 repetições (N=5000 em 10), terminou
+par_4x8.48301.out: 10/10 repetições (N=5000 em 10), terminou
+
+=== Submissões ===
+Todas as configurações já foram submetidas.
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+             48320 LAD_geral par_1x32 fppd3201  R      12:01      1 atlantica14
+----- Sun Nov 29 17:03:02 -03 2026
+=== Fila ===
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+
+=== Resultados ===
+sequencial.48269.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x16.48315.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x2.48270.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x32.48320.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x4.48285.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x6.48288.out: 10/10 repetições (N=5000 em 10), terminou
+par_1x8.48293.out: 10/10 repetições (N=5000 em 10), terminou
+par_2x4.48303.out: 10/10 repetições (N=5000 em 10), terminou
+par_2x8.48297.out: 10/10 repetições (N=5000 em 10), terminou
+par_4x2.48309.out: 10/10 repetições (N=5000 em 10), terminou
+par_4x8.48301.out: 10/10 repetições (N=5000 em 10), terminou
+
+=== Submissões ===
+Todas as configurações já foram submetidas.
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+##### Todas as medições terminaram em Sun Nov 29 17:03:03 -03 2026

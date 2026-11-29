@@ -1,0 +1,23 @@
+#!/bin/bash
+#SBATCH -J hello
+#SBATCH -N 2
+#SBATCH --ntasks-per-node=2
+#SBATCH --exclusive
+#SBATCH --export=ALL
+#SBATCH --no-requeue
+#SBATCH -t 00:05:00
+#SBATCH -o %x.%j.out
+
+# 01-hello em 2 nós + lscpu de um nó de computação (itens da entrega).
+# Submeter de dentro de lad-go-mpi/, depois de rodar "make":
+#   sbatch ../jobs/hello.job
+
+export PATH=/LADAPPs/OpenMPI/openmpi-4.1.1/bin:$PATH
+
+echo "Início: $(date)"
+echo "Job:    $SLURM_JOB_ID"
+echo "Nós:    $SLURM_JOB_NODELIST"
+mpirun -np 4 --map-by ppr:2:node ./bin/01-hello
+echo "--- lscpu em $(hostname) ---"
+lscpu
+echo "Fim:    $(date)"
